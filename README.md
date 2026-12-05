@@ -5,7 +5,15 @@
 </div>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/313d80cd-7b4b-42f6-98dc-fe7e47346ec7" alt="ArtBoard" style="background: transparent; border: none; box-shadow: none;" />
+  <img src="https://github.com/user-attachments/assets/313d80cd-7b4b-42f6-98dc-fe7e47346ec7" alt="AniWay logo" style="background: transparent; border: none; box-shadow: none;" />
+
+  **Animated stickers for your Wayland desktop**
+
+  ![Version](https://img.shields.io/badge/version-0.2.0-555?style=for-the-badge)
+  ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+  ![GTK4](https://img.shields.io/badge/GTK4-4A86CF?style=for-the-badge&logo=gtk&logoColor=white)
+  ![Wayland](https://img.shields.io/badge/Wayland-FFBC00?style=for-the-badge&logo=wayland&logoColor=black)
+  ![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=for-the-badge)
 </div>
 
 ---
@@ -14,7 +22,12 @@
 
 |  |  |
 | :---: | :---: |
-| ![Preview 1](assets/preview1.gif) | ![Preview 2](assets/preview2.gif) |
+| ![Stickers on the desktop](assets/preview1.gif) | ![Stickers on the desktop](assets/preview2.gif) |
+
+<p align="center">
+  <img src="assets/editor.webp" alt="AniWay editor with the monitor map" width="100%">
+  <br><sub>The editor: place each sticker on a map of your monitors and tune its scale, opacity, speed and layer.</sub>
+</p>
 
 ---
 
